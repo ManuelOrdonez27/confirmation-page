@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Form Page</title>
+  <title>Confirmación de asistencia</title>
 
   <link href="https://fonts.googleapis.com/css2?family=Meow+Script&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap" rel="stylesheet">
@@ -11,8 +11,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Spicy+Rice&display=swap" rel="stylesheet">
   
   <style>
+    /* Paleta patitos de hule: amarillo, naranja y negro
+       Amarillo:  #ffd93d
+       Crema:     #fff9d6
+       Naranja:   #ff7a00 / #c25000
+       Negro:     #1a1a1a
+    */
     body {
-      background-color: #fbd5e5;
+      background-color: #ffd93d;
       font-family: "Afacad Flux", sans-serif;
       text-align: center;
       padding-top: 50px;
@@ -22,94 +28,99 @@
     }
    
     div {  
-      border: 8px solid #e6a6e4;  
-      outline: 8px solid #e6a6e4;  
+      border: 8px solid #1a1a1a;  
+      outline: 8px solid #ff7a00;  
       border-radius: 12px; 
       outline-offset: 0.5em; 
       padding: 5px;
     }    
     
     h1 {
-      color: #fcf5f5;
+      color: #ffffff;
+      text-shadow: 2px 2px 0 #1a1a1a;
       font-family: "Meow Script", cursive;
       font-weight: 400;
       font-style: normal; 
       font-size: 4.5em;
-     
     }
 
-   h3 {
-      color: #af7ead;
+    h3 {
+      color: #1a1a1a;
       font-family: "Spicy Rice", serif;
       font-weight: 300;
       font-style: normal; 
       font-size: 2.5em;
-     
     }
 
-   p {
-      color: #ff99cc;
-     font-size: 1.5em;
-     font-weight: 600;
-     font-family: "Afacad Flux", sans-serif;
+    p {
+      color: #c25000;
+      font-size: 1.5em;
+      font-weight: 600;
+      font-family: "Afacad Flux", sans-serif;
     }
 
     img {
       margin-top: 20px;
     }
 
-   .guest-name {
-      color: #fcf5f5;
+    .guest-name {
+      color: #1a1a1a;
       font-size: 1.5em;
       margin-top: 10px;
-   }
+    }
 
-  .center {
+    .center {
       display: block;
       margin-left: auto;
       margin-right: auto;
       width: 50%;
-  }
+    }
+
     .qr-code {
       margin-top: 20px;
     }
-    .button {
-    border: 2px solid #ffffff;
-    background-color: #ccccff;
-    font-family: "Afacad Flux", sans-serif;
-    font-size: 1.5em;
-    border-radius: 12px;
-    margin-top: 15px;
-    margin-bottom: 10px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    color: #ffffff;
-    }
-input[type=number] {
-  font-size: 1.5em;
-  border: 2px solid #ffffff;
-  background-color:#ffffcc;
-  font-family: "Afacad Flux", sans-serif;
-  color: "#99ccff";
-  }
-  input[type=text] {
-  font-size: 1.5em;
-  border: 2px solid #ffffff;
-  background-color:#ffffcc;
-  font-family: "Afacad Flux", sans-serif;
-  color: "#99ccff";
-  }
-  ::placeholder {
-  color: #ffccff;
-  opacity: 1; /* Firefox */
-}
 
-::-ms-input-placeholder { /* Edge 12 -18 */
-  color: #ffccff;
-}
+    .button {
+      border: 2px solid #ff7a00;
+      background-color: #1a1a1a;
+      font-family: "Afacad Flux", sans-serif;
+      font-size: 1.5em;
+      border-radius: 12px;
+      margin-top: 15px;
+      margin-bottom: 10px;
+      padding-top: 10px;
+      padding-bottom: 10px;
+      color: #ffd93d;
+    }
+
+    input[type=number] {
+      font-size: 1.5em;
+      border: 2px solid #ff7a00;
+      background-color: #fff9d6;
+      font-family: "Afacad Flux", sans-serif;
+      color: #1a1a1a;
+    }
+
+    input[type=text] {
+      font-size: 1.5em;
+      border: 2px solid #ff7a00;
+      background-color: #fff9d6;
+      font-family: "Afacad Flux", sans-serif;
+      color: #1a1a1a;
+    }
+
+    ::placeholder {
+      color: #b8a15a;
+      opacity: 1; /* Firefox */
+    }
+
+    ::-ms-input-placeholder { /* Edge 12 -18 */
+      color: #b8a15a;
+    }
+
     .hidden {
-   display: none;
-}
+      display: none;
+    }
 
   </style>
 
