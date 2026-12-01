@@ -42,7 +42,7 @@ html,body{
 .icon{width:18%;max-width:80px;height:auto}
 .brand{width:min(420px,90%);display:block;margin:10px auto}
 .age-number{
-  width:12%;
+  width:22%;
   max-width:100px;
   height:auto;
   object-fit:contain;
