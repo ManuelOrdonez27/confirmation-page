@@ -145,8 +145,8 @@ input::placeholder{color:#b8a15a;opacity:1}
 }
 
 .hero {
-    width: 90%;
-      max-width: 120px;
+    width: 70%;
+      max-width: 280px;
 }
 
 .age-number {
