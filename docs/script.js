@@ -76,10 +76,18 @@ function handleSubmit(e) {
     )
     .then(response => response.text())
     .then(data => {
-        console.log(data);
-        localStorage.setItem('formSubmitted', 'true');
+    console.log(data);
+
+    // Reproducir sonido de confirmación exitosa
+    playSound(sfxSuccess, { volume: 0.35 });
+
+    localStorage.setItem('formSubmitted', 'true');
+
+    // Dar tiempo para escuchar el sonido antes de redirigir
+    setTimeout(() => {
         window.location.href = 'thanks.html?name=' + encodeURIComponent(guestName);
-    })
+    }, 1200);
+})
     .catch(error => {
         submitButton.disabled = false;
         submitButton.textContent = "Enviar 🚀";
