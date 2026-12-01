@@ -1,0 +1,113 @@
+/* Reset-ish */
+* { box-sizing: border-box; }
+
+/* Paleta patitos de hule
+   Amarillo:  #ffd93d   Crema: #fff9d6
+   Naranja:   #ff7a00 / #c25000   Negro: #1a1a1a */
+:root{
+  --bg1: #ffe680;
+  --bg2: #ffd93d;
+  --accent: #c25000;
+  --accent-2: #ff7a00;
+  --ink: #1a1a1a;
+  --panel: #fff9d6;
+}
+
+html,body{
+  height:100%;margin:0;padding:0;
+  font-family:'Afacad Flux', sans-serif;
+  background: radial-gradient(1200px 600px at 10% 20%, rgba(255,255,255,0.45), transparent), linear-gradient(120deg,var(--bg1),var(--bg2));
+  color:var(--ink);
+}
+
+/* Contenedor principal */
+.main-box{
+  max-width:1000px;margin:24px auto;padding:18px;border-radius:14px;
+  background:var(--panel);
+  border:8px solid var(--ink);
+  outline:8px solid var(--accent-2);
+  outline-offset:0;
+}
+
+.header{text-align:center}
+.logo{width:160px;max-width:28%;height:auto;display:block;margin:8px auto}
+.image-row{display:flex;justify-content:center;align-items:center;gap:18px;margin:6px 0}
+.hero{width:38%;max-width:320px;height:auto}
+.icon{width:18%;max-width:80px;height:auto}
+.brand{width:min(420px,90%);display:block;margin:10px auto}
+
+.title{
+  color:var(--ink);
+  font-family:'Spicy Rice',serif;font-weight:400;
+  text-align:center;font-size:1.7rem;margin:12px 0;letter-spacing:0.4px;
+}
+
+.form{display:grid;gap:12px;align-items:center;max-width:640px;margin:0 auto}
+label{color:var(--accent);font-weight:700;font-size:1.15rem;text-align:left}
+
+input[type=text], input[type=number]{
+  font-family:'Afacad Flux', sans-serif;
+  font-size:1.15rem;
+  padding:12px;
+  border-radius:10px;
+  border:2px solid var(--accent-2);
+  background:#fff;
+  color:var(--ink);
+}
+input[type=text]:focus, input[type=number]:focus{outline:3px solid var(--ink);outline-offset:1px}
+input::placeholder{color:#b8a15a;opacity:1}
+
+.controls{display:flex;justify-content:center}
+.button{
+  padding:12px 24px;border-radius:12px;
+  border:2px solid var(--accent-2);
+  background:var(--ink);color:#ffd93d;
+  font-family:'Afacad Flux', sans-serif;font-weight:700;font-size:1.2rem;
+  cursor:pointer;transition:transform .18s ease, box-shadow .18s ease;
+}
+.button:active{transform:translateY(2px) scale(.995)}
+.button:hover{box-shadow:0 6px 0 var(--accent-2);transform:translateY(-2px)}
+.button:disabled{opacity:.7;cursor:wait}
+
+/* Loader */
+.loader{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:8px}
+.pixel-spinner{display:flex;gap:6px}
+.pixel-spinner span{width:14px;height:14px;background:var(--accent-2);display:block;border-radius:50%;animation:pixel-bounce 0.9s infinite ease-in-out}
+.pixel-spinner span:nth-child(2){animation-delay:.12s;background:#ffd93d;border:2px solid var(--ink)}
+.pixel-spinner span:nth-child(3){animation-delay:.24s;background:var(--ink)}
+@keyframes pixel-bounce{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(-10px) scaleY(1.08)}}
+
+.hidden{display:none}
+
+.message{min-height:1.4em;color:var(--accent);font-weight:600;text-align:center}
+
+.footer{margin-top:16px;text-align:center;color:#7a4a00}
+.credits{font-size:.95rem}
+
+/* Sombra suave del panel (antes "neon") */
+.neon-glow{box-shadow:0 10px 0 rgba(26,26,26,0.15)}
+
+.floating{animation:float 3s ease-in-out infinite}
+@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-8px)}100%{transform:translateY(0)}}
+
+/* Textos de la página de gracias */
+.neon-text{color:var(--accent);font-weight:700;font-size:1.3rem}
+.guest-name{color:var(--ink);font-family:'Spicy Rice',serif;font-weight:400;font-size:1.8rem;margin:10px 0}
+
+@media (max-width:600px){
+  .hero{width:55%}
+  .icon{width:30%}
+  .title{font-size:1.25rem}
+}
+@media (min-width:601px) and (max-width:1000px){
+  .hero{width:46%}
+  .icon{width:22%}
+}
+@media (min-width:1001px){
+  .form{grid-template-columns:1fr 1fr;gap:14px}
+  label{grid-column:span 2}
+  .controls{grid-column:span 2}
+}
+
+/* Accesibilidad */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
