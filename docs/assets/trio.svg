@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 620 230" width="620" height="230" role="img" aria-label="Tres patitos de hule">
+  <defs><g id="d">  <g stroke="#1a1a1a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- cola -->
+    <path d="M150 112 Q186 104 178 66 Q158 76 138 98 Z" fill="#ffd93d"/>
+    <!-- cuerpo -->
+    <ellipse cx="102" cy="138" rx="72" ry="44" fill="#ffd93d"/>
+    <!-- ala -->
+    <path d="M92 132 Q122 104 152 132 Q128 160 92 132 Z" fill="#ffc400"/>
+    <!-- cabeza -->
+    <circle cx="82" cy="72" r="42" fill="#ffd93d"/>
+    <!-- pico -->
+    <ellipse cx="38" cy="86" rx="26" ry="13" fill="#ff7a00"/>
+  </g>
+  <!-- mejilla, ojo y brillos -->
+  <circle cx="64" cy="88" r="8" fill="#ff9a6b" opacity=".65"/>
+  <circle cx="72" cy="64" r="6.5" fill="#1a1a1a"/>
+  <circle cx="74" cy="61.5" r="2.2" fill="#fff"/>
+  <path d="M62 44 Q74 36 88 40" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+  <path d="M30 84 Q40 90 52 84" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+</g></defs>
+  <g transform="translate(10,60) scale(.72)"><use xlink:href="#d" href="#d"/>
+    <!-- moño -->
+    <g stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round"><path d="M70 30 L44 14 L46 46 Z" fill="#ff5ea8"/><path d="M70 30 L96 14 L94 46 Z" fill="#ff5ea8"/><circle cx="70" cy="30" r="8" fill="#ff7bbd"/></g>
+  </g>
+  <g transform="translate(205,0) scale(1.05)"><use xlink:href="#d" href="#d"/></g>
+  <g transform="translate(420,60) scale(.72)"><use xlink:href="#d" href="#d"/>
+    <!-- gorrito de fiesta -->
+    <g stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round"><path d="M64 36 L82 -12 L102 40 Z" fill="#ff7a00"/><circle cx="82" cy="-14" r="8" fill="#fff"/></g>
+  </g>
+</svg>
