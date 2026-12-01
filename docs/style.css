@@ -39,7 +39,7 @@ html,body{
 .logo{width:160px;max-width:28%;height:auto;display:block;margin:8px auto}
 .logo-top{
   width:220px;
-  max-width:60%;
+  max-width:80%;
   height:auto;
   margin:8px auto;
 }
@@ -124,7 +124,7 @@ input::placeholder{color:#b8a15a;opacity:1}
   }
    .logo-top{
   width:180px;
-  max-width:75%;
+  max-width:80%;
 }
   .hero{width:55%}
   .icon{width:30%}
