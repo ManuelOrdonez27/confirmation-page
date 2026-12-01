@@ -1,216 +1,73 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Confirmación de asistencia</title>
-
-  <link href="https://fonts.googleapis.com/css2?family=Meow+Script&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Spicy+Rice&display=swap" rel="stylesheet">
-  
-  <style>
-    /* Paleta patitos de hule: amarillo, naranja y negro
-       Amarillo:  #ffd93d
-       Crema:     #fff9d6
-       Naranja:   #ff7a00 / #c25000
-       Negro:     #1a1a1a
-    */
-    body {
-      background-color: #ffd93d;
-      font-family: "Afacad Flux", sans-serif;
-      text-align: center;
-      padding-top: 50px;
-      padding-right: 20px;
-      padding-bottom: 50px;
-      padding-left: 20px;
-    }
-   
-    div {  
-      border: 8px solid #1a1a1a;  
-      outline: 8px solid #ff7a00;  
-      border-radius: 12px; 
-      outline-offset: 0.5em; 
-      padding: 5px;
-    }    
-    
-    h1 {
-      color: #ffffff;
-      text-shadow: 2px 2px 0 #1a1a1a;
-      font-family: "Meow Script", cursive;
-      font-weight: 400;
-      font-style: normal; 
-      font-size: 4.5em;
-    }
-
-    h3 {
-      color: #1a1a1a;
-      font-family: "Spicy Rice", serif;
-      font-weight: 300;
-      font-style: normal; 
-      font-size: 2.5em;
-    }
-
-    p {
-      color: #c25000;
-      font-size: 1.5em;
-      font-weight: 600;
-      font-family: "Afacad Flux", sans-serif;
-    }
-
-    img {
-      margin-top: 20px;
-    }
-
-    .guest-name {
-      color: #1a1a1a;
-      font-size: 1.5em;
-      margin-top: 10px;
-    }
-
-    .center {
-      display: block;
-      margin-left: auto;
-      margin-right: auto;
-      width: 50%;
-    }
-
-    .qr-code {
-      margin-top: 20px;
-    }
-
-    .button {
-      border: 2px solid #ff7a00;
-      background-color: #1a1a1a;
-      font-family: "Afacad Flux", sans-serif;
-      font-size: 1.5em;
-      border-radius: 12px;
-      margin-top: 15px;
-      margin-bottom: 10px;
-      padding-top: 10px;
-      padding-bottom: 10px;
-      color: #ffd93d;
-    }
-
-    input[type=number] {
-      font-size: 1.5em;
-      border: 2px solid #ff7a00;
-      background-color: #fff9d6;
-      font-family: "Afacad Flux", sans-serif;
-      color: #1a1a1a;
-    }
-
-    input[type=text] {
-      font-size: 1.5em;
-      border: 2px solid #ff7a00;
-      background-color: #fff9d6;
-      font-family: "Afacad Flux", sans-serif;
-      color: #1a1a1a;
-    }
-
-    ::placeholder {
-      color: #b8a15a;
-      opacity: 1; /* Firefox */
-    }
-
-    ::-ms-input-placeholder { /* Edge 12 -18 */
-      color: #b8a15a;
-    }
-
-    .hidden {
-      display: none;
-    }
-
-  </style>
-
-  
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Spicy+Rice&display=swap" rel="stylesheet">
+<title>Confirmación - Luciana</title>
+<link rel="stylesheet" href="style.css" />
 </head>
-  <div>
-    <!-- Image -->
-   <img src="assets/top.png" alt="Logo" width="300">
-    <br>
-    <img src="assets/luciana-removebg-preview.png" alt="Logo" width="300">
-    <br>
-    <img src="assets/Product_Image_-_2024-06-24T133614.965-removebg-preview.png" alt="Logo" width="200">
-    <br>
-<body>
-  
-  <h3>Ingrese su nombre para confirmar su asistencia (:</h3>
-  <form id="guest-form">
-    <p for="name">Nombre:</p>
-    <input type="text" id="name" name="name" placeholder="Ingrese su nombre" pattern="[A-Za-zÀ-ÖØ-öø-ÿ\s]+" required>
-    
-    <p for="guests-number">Número de personas que asistirán:</p>
-    <input type="number" id="guests-number" name="guests-number" placeholder="Ingrese núm. de personas" min="1" required>
-    <br><br>
-    <button id= "submitButton" class="button" type="submit" onclick ="handleSubmit(event)">Enviar</button>
-    <br><br>
-    <div class="hidden" id="loadingText" style= "border: 0px;  outline: 0px; border-radius: 0px; outline-offset: 0px; padding: 0px">
-     <p  style= "font-size: 0.9em">Espere un momento por favor...</p>
-      </div>
-  </form>
-  <img src="assets/f7660ac4-8b23-489c-a6e4-c44524339422-removebg-preview.png" alt="Logo" width="150">
+<body class="page">
+<div class="container main-box neon-glow">
+<header class="header">
+<img src="assets/duck.svg" alt="Patito de hule" class="logo" />
 
-  <script>
-    function handleSubmit(e) {
 
-    e.preventDefault(); // Prevent the form from submitting traditionally
-
-    const guestName = document.getElementById('name').value;
-    const guestNumber = document.getElementById('guests-number').value;
-    const loadingText = document.getElementById('loadingText');
-    const submitButton = e.target;
-    console.log(submitButton.textContent);
-
-    
-
-    if(localStorage.getItem('formSubmitted') === 'true') {
-    
-    alert("¡Ya has confirmado tu asistencia!, gracias :D");
-      return;
-    }
-    const namePattern = /^[A-Za-zÀ-ÖØ-öø-ÿ\s]+$/;
-    if(!namePattern.test(guestName)){
-      alert("Ingrese un nombre válido o_O");
-      return;
-    }
-    if(isNaN(guestNumber) || guestNumber < 1 || guestNumber > 5) {
-    alert("Por favor, ingrese un número válido de personas o_O");
-      return
-    
-    }
-
-    
-    // Send the guest name to the Google Apps Script URL
-    if (guestName && guestNumber) {
-      console.log("Disabling button");
-      submitButton.disabled = true;
-      submitButton.textContent = "Enviando..."
-      loadingText.style.display = "block";
-      fetch(`https://script.google.com/macros/s/AKfycbx8HXuBg_-SPcFg7qOzRpOma-HjlQQvf58Wk2Ad3p0BO-cdPXcKa1UdjnesmpE_iUTS/exec?name=${encodeURIComponent(guestName)}&guests=${encodeURIComponent(guestNumber)}`) //+ encodeURIComponent(guestName))
-        .then(response => response.text())
-        .then(data => {
-          console.log(data); // Log response from the Apps Script
-          localStorage.setItem('formSubmitted', 'true');
-          // Redirect to the thank you page after successful submission
-          window.location.href = 'thanks.html?name=' + encodeURIComponent(guestName);
-        })
-        .catch(error => {
-          submitButton.disabled =  false;
-          submitButton.textContent = "Enviar"
-          loadingText.style.display = "none";
-          
-          console.error('Error:', error);
-        });
-    } else {
-      alert('Por favor ingrese su nombre y el numero de personas.');
-      submitButton.disabled =  false;
-      loadingText.style.display = "none";
-    }
-  }
-</script>
-
-</body>
+<div class="image-row fade-in">
+<img src="assets/LUCIANA-patos.png" alt="Luciana" class="hero" />
+<img src="assets/estrellas-patos.png" alt="" class="icon" />
 </div>
+
+
+<img src="assets/trio.svg" alt="Tres patitos de hule" class="brand fade-in" />
+</header>
+
+
+<main>
+<h3 class="title fade-in floating">🐥 Ingresa los siguientes datos para confirmar tu asistencia 🎉🎈</h3>
+
+
+<form id="guest-form" class="form" aria-label="Formulario de confirmación">
+<label for="name">Nombre:</label>
+<input type="text" id="name" name="name" placeholder="Ingresa tu nombre ✍" pattern="[A-Za-zÀ-ÖØ-öø-ÿ\s]+" required />
+
+
+<label for="guests-number">Número de personas que asistirán:</label>
+<input type="number" id="guests-number" name="guests-number" placeholder="Ingrese núm. de personas 👥" min="1" max="5" required />
+
+
+<div class="controls">
+<button id="submitButton" class="button" type="submit">Enviar 🚀</button>
+</div>
+
+
+<!-- Animated loader (hidden initially) -->
+<div id="loader" class="loader hidden" role="status" aria-live="polite">
+<div class="pixel-spinner">
+<span></span><span></span><span></span>
+</div>
+<p class="sr-only">Enviando...</p>
+</div>
+
+
+<p id="message" class="message" aria-live="polite"></p>
+</form>
+<img src="assets/duck.svg" alt="Patito de hule" class="logo fade-in floating" />
+</main>
+
+<footer class="footer">
+<p class="credits">Sitio desarrollado por Manuel Ordoñez</p>
+</footer>
+</div>
+
+
+<!-- Audio elements (drop your sound files in assets/) -->
+<audio id="sfx-send" src="assets/sfx_send.mp3" preload="auto"></audio>
+<audio id="sfx-success" src="assets/sfx_success.mp3" preload="auto"></audio>
+<audio id="sfx-hover" src="assets/sfx_hover.mp3" preload="auto"></audio>
+<audio id="sfx-intro" src="assets/sfx_intro.mp3" preload="auto"></audio>
+
+
+<script src="script.js"></script>
+</body>
 </html>
