@@ -72,7 +72,7 @@ function handleSubmit(e) {
     playSound(sfxSend, { volume: 0.18 });
 
     fetch(
-      `https://script.google.com/macros/s/AKfycbx8HXuBg_-SPcFg7qOzRpOma-HjlQQvf58Wk2Ad3p0BO-cdPXcKa1UdjnesmpE_iUTS/exec?name=${encodeURIComponent(guestName)}&guests=${encodeURIComponent(guestNumber)}`
+      `https://script.google.com/macros/s/AKfycbyqOOiSHpWmS9aYKPjgCG5Lg0_4nRxqOxSvylWairHfnf9zV-qje4_5hsUR3RB-2OIF/exec/exec?name=${encodeURIComponent(guestName)}&guests=${encodeURIComponent(guestNumber)}`
     )
     .then(response => response.text())
     .then(data => {
