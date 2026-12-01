@@ -42,8 +42,8 @@ html,body{
 .icon{width:18%;max-width:80px;height:auto}
 .brand{width:min(420px,90%);display:block;margin:10px auto}
 .age-number{
-  width:22%;
-  max-width:100px;
+  width:28%;
+  max-width:180px;
   height:auto;
   object-fit:contain;
   flex-shrink:0;
@@ -119,6 +119,10 @@ input::placeholder{color:#b8a15a;opacity:1}
 
   .hero{width:55%}
   .icon{width:30%}
+  .age-number{
+  width:28%;
+  max-width:110px;   
+}
   .title{font-size:1.25rem}
 }
 @media (min-width:601px) and (max-width:1000px){
