@@ -41,7 +41,13 @@ html,body{
 .hero{width:38%;max-width:320px;height:auto}
 .icon{width:18%;max-width:80px;height:auto}
 .brand{width:min(420px,90%);display:block;margin:10px auto}
-
+.age-number{
+  width:12%;
+  max-width:100px;
+  height:auto;
+  object-fit:contain;
+  flex-shrink:0;
+}
 .title{
   color:var(--ink);
   font-family:'Spicy Rice',serif;font-weight:400;
