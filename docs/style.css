@@ -145,14 +145,14 @@ input::placeholder{color:#b8a15a;opacity:1}
 }
 
 .hero {
-    width: 70%;
+    width: 95%;
       max-width: 280px;
 }
 
 .age-number {
     width: 50%;
     max-width: 100px;
-      margin-left: -28px;
+      margin-left: -300px;
 }
   .icon{width:30%}
   
