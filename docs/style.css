@@ -139,12 +139,20 @@ input::placeholder{color:#b8a15a;opacity:1}
   width:180px;
   max-width:80%;
 }
-  .hero{width:55%}
-  .icon{width:30%}
-  .age-number{
-  width:28%;
-  max-width:110px;   
+  .image-row {
+    gap: 6px;
 }
+
+.hero {
+    width: 48%;
+}
+
+.age-number {
+    width: 30%;
+    max-width: 100px;
+}
+  .icon{width:30%}
+  
   .title{font-size:1.25rem}
 }
 @media (min-width:601px) and (max-width:1000px){
