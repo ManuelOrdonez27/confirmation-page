@@ -21,12 +21,18 @@ html,body{
 }
 
 /* Contenedor principal */
+/* Contenedor principal */
 .main-box{
-  max-width:1000px;margin:24px auto;padding:18px;border-radius:14px;
+  max-width:1000px;
+  width:calc(100% - 40px);
+  margin:24px auto;
+  padding:18px;
+  border-radius:14px;
   background:var(--panel);
   border:8px solid var(--ink);
-  outline:8px solid var(--accent-2);
-  outline-offset:0;
+  box-shadow:
+    0 0 0 8px var(--accent-2),
+    0 10px 0 16px rgba(26,26,26,0.15);
 }
 
 .header{text-align:center}
@@ -95,6 +101,16 @@ input::placeholder{color:#b8a15a;opacity:1}
 .guest-name{color:var(--ink);font-family:'Spicy Rice',serif;font-weight:400;font-size:1.8rem;margin:10px 0}
 
 @media (max-width:600px){
+  .main-box{
+    width:calc(100% - 32px);
+    margin:20px auto;
+    padding:12px;
+    border-width:6px;
+    box-shadow:
+      0 0 0 6px var(--accent-2),
+      0 8px 0 12px rgba(26,26,26,0.15);
+  }
+
   .hero{width:55%}
   .icon{width:30%}
   .title{font-size:1.25rem}
