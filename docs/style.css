@@ -122,7 +122,10 @@ input::placeholder{color:#b8a15a;opacity:1}
       0 0 0 6px var(--accent-2),
       0 8px 0 12px rgba(26,26,26,0.15);
   }
-
+   .logo-top{
+  width:180px;
+  max-width:75%;
+}
   .hero{width:55%}
   .icon{width:30%}
   .age-number{
